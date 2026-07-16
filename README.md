@@ -99,5 +99,5 @@ This project demonstrates practical implementation and experimentation with mode
 ## Author
 
 Sathwik
-M.Tech in Artificial Intelligence
+B.Tech in Artificial Intelligence
 Indian Institute of Technology Hyderabad
